@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Знак Увынска">
+  <title>Знак Увынска (упрощённая версия)</title>
+  <circle cx="100" cy="100" r="92" fill="#004179" stroke="#0b2c4d" stroke-width="5"/>
+  <circle cx="100" cy="100" r="62" fill="none" stroke="#eef3f8" stroke-width="9"/>
+  <path d="M 100.0 25.0 L 103.2 33.6 L 112.4 34.0 L 105.2 39.7 L 107.6 48.5 L 100.0 43.5 L 92.4 48.5 L 94.8 39.7 L 87.6 34.0 L 96.8 33.6 Z" fill="#d7a63e" stroke="#0b2c4d" stroke-width="2.4" stroke-linejoin="round"/><path d="M 159.0 67.8 L 162.2 76.4 L 171.3 76.8 L 164.2 82.5 L 166.6 91.4 L 159.0 86.3 L 151.3 91.4 L 153.7 82.5 L 146.6 76.8 L 155.7 76.4 Z" fill="#d7a63e" stroke="#0b2c4d" stroke-width="2.4" stroke-linejoin="round"/><path d="M 136.4 137.2 L 139.7 145.7 L 148.8 146.1 L 141.7 151.9 L 144.1 160.7 L 136.4 155.7 L 128.8 160.7 L 131.2 151.9 L 124.1 146.1 L 133.2 145.7 Z" fill="#d7a63e" stroke="#0b2c4d" stroke-width="2.4" stroke-linejoin="round"/><path d="M 63.6 137.2 L 66.8 145.7 L 75.9 146.1 L 68.8 151.9 L 71.2 160.7 L 63.6 155.7 L 55.9 160.7 L 58.3 151.9 L 51.2 146.1 L 60.3 145.7 Z" fill="#d7a63e" stroke="#0b2c4d" stroke-width="2.4" stroke-linejoin="round"/><path d="M 41.0 67.8 L 44.3 76.4 L 53.4 76.8 L 46.3 82.5 L 48.7 91.4 L 41.0 86.3 L 33.4 91.4 L 35.8 82.5 L 28.7 76.8 L 37.8 76.4 Z" fill="#d7a63e" stroke="#0b2c4d" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M 88 144 L 95 112 L 105 112 L 112 144 Z" fill="#eef3f8"/>
+  <circle cx="100" cy="106" r="9" fill="#d7a63e" stroke="#0b2c4d" stroke-width="3"/>
+  <path d="M 83.6 94.5 A 20 20 0 0 1 116.4 94.5" fill="none" stroke="#eef3f8" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M 76.2 89.4 A 29 29 0 0 1 123.8 89.4" fill="none" stroke="#eef3f8" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
