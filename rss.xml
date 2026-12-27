@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Новости города Увынск</title>
+    <link>https://xn--b1aqiqh3c.xn--p1ai/</link>
+    <description>Официальные новости и объявления администрации города Увынск</description>
+    <language>ru</language>
+    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Увынск подводит итоги 2026 года</title>
+      <link>https://вики.увынск.рф/wiki/Увынск</link>
+      <guid isPermaLink="true">https://вики.увынск.рф/wiki/Увынск</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0300</pubDate>
+      <description>За год город вырос до четырёх автономных районов и четырёх платформ — Telegram, Discord, Matrix и IRC. В Центральном, Радиотехническом, Политическом и Художественном районах сейчас состоит около 230 жителей.</description>
+    </item>
+    <item>
+      <title>Опубликована Конституция Увынска</title>
+      <link>https://вики.увынск.рф/wiki/Конституция_Увынска</link>
+      <guid isPermaLink="true">https://вики.увынск.рф/wiki/Конституция_Увынска</guid>
+      <pubDate>Sun, 25 Oct 2026 11:00:00 +0300</pubDate>
+      <description>На Увывики размещён основной закон интернет-государства: основы конституционного строя, права и свободы граждан, государственное устройство и официальные символы.</description>
+    </item>
+    <item>
+      <title>Запущен мониторинг доступности городских сайтов</title>
+      <link>https://xn--80a7abcbg.xn--b1aqiqh3c.xn--p1ai/</link>
+      <guid isPermaLink="true">https://xn--80a7abcbg.xn--b1aqiqh3c.xn--p1ai/</guid>
+      <pubDate>Mon, 12 Oct 2026 10:00:00 +0300</pubDate>
+      <description>Сервис «Статус сайтов» показывает состояние Увывики, Гита, IRC и других площадок на домене увынск.рф.</description>
+    </item>
+    <item>
+      <title>Политический и Художественный районы отделились от Радиотехнического</title>
+      <link>https://вики.увынск.рф/wiki/Увынск</link>
+      <guid isPermaLink="true">https://вики.увынск.рф/wiki/Увынск</guid>
+      <pubDate>Thu, 21 May 2026 12:00:00 +0300</pubDate>
+      <description>В городе стало четыре автономных района. Новые районы ведут собственные телеграм-каналы и сохраняют самоуправление.</description>
+    </item>
+    <item>
+      <title>Для граждан открыты медиасервер и облачное хранилище</title>
+      <link>https://вики.увынск.рф/wiki/Увынск</link>
+      <guid isPermaLink="true">https://вики.увынск.рф/wiki/Увынск</guid>
+      <pubDate>Sat, 18 Apr 2026 10:00:00 +0300</pubDate>
+      <description>На домене увынск.рф запущены Jellyfin, Nextcloud и файлообменник — доступ ко всем сервисам собран в списке городских сайтов.</description>
+    </item>
+    <item>
+      <title>Центральный и Радиотехнический районы объединились в Увынск</title>
+      <link>https://вики.увынск.рф/wiki/Увынск</link>
+      <guid isPermaLink="true">https://вики.увынск.рф/wiki/Увынск</guid>
+      <pubDate>Wed, 22 Oct 2025 12:00:00 +0300</pubDate>
+      <description>Объединение положило начало федеративному устройству города: районы сохранили автономию и собственные площадки.</description>
+    </item>
+  </channel>
+</rss>
